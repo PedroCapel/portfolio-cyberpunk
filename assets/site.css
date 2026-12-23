@@ -167,6 +167,7 @@ html.reduce-motion{scroll-behavior:auto}
 
 /* Projeto real em destaque */
 .featured{display:grid;grid-template-columns:1.2fr .8fr;gap:32px;margin:52px 0 0;padding:30px;border:1px solid var(--cyan);background:linear-gradient(120deg,rgba(99,245,255,.08),rgba(157,85,255,.10) 60%,rgba(9,6,17,.4));position:relative}
+.featured+.featured{margin-top:16px}
 .featured .number{font:13px var(--mono);color:var(--green)}
 .featured h3{font-size:clamp(1.6rem,3vw,2.3rem);letter-spacing:-.04em;margin:14px 0 12px}
 .featured p{margin:0 0 12px;color:var(--muted);line-height:1.6}
